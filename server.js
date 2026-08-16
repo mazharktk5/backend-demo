@@ -15,6 +15,7 @@ const app = express();
 // ── Core Middleware ──────────────────────────────────────────────────────────
 const allowedOrigins = [
     'http://localhost:5173',
+    'https://front-end-demo-six.vercel.app',
     process.env.FRONTEND_URL,
 ].filter(Boolean);
 
